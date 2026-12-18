@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="absar-header.svg" width="100%" alt="ABSAR AHMAD BANDAY — Embedded Systems, Robotics, IoT and Automation" />
+<img src="absar-header.svg" width="100%" alt="ABSAR BANDAY — Embedded Systems, Robotics, IoT and Automation" />
 
 <br/>
+
+
 
 **ELECTRICAL ENGINEER · EMBEDDED SYSTEMS · EV · IoT · AUTOMATION**
 
