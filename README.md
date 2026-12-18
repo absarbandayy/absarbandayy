@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-control-room.svg" width="100%" alt="ABSAR BANDAY — Embedded Systems / Robotics / Intelligent Hardware" />
+<img src="hero-control-room.svg" width="100%" alt="ABSAR BANDAY — Embedded Systems / Robotics / Intelligent Hardware" />
 
 <br/>
 
@@ -107,7 +107,7 @@ I am interested in the engineering layer where software meets the physical world
 ## `// 02. SELECTED ENGINEERING WORK`
 
 <div align="center">
-<img src="assets/ev-control-architecture.svg" width="100%" alt="EV diagnostic and tuning platform system architecture" />
+<img src="ev-control-architecture.svg" width="100%" alt="EV diagnostic and tuning platform system architecture" />
 </div>
 
 ### `01` — CLOSED-LOOP EV DIAGNOSTIC & TUNING PLATFORM
@@ -236,7 +236,7 @@ Contributed to a hardware-driven construction-management and operational-monitor
 ## `// 04. HARDWARE & SYSTEMS MINDSET`
 
 <div align="center">
-<img src="assets/signal-lab.svg" width="100%" alt="Signal traces and engineering instrumentation graphic" />
+<img src="signal-lab.svg" width="100%" alt="Signal traces and engineering instrumentation graphic" />
 </div>
 
 I approach engineering problems through a practical systems workflow:
