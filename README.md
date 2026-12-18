@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/absar-header.svg" width="100%" alt="ABSAR AHMAD BANDAY — Embedded Systems, Robotics, IoT and Automation" />
+<img src="absar-header.svg" width="100%" alt="ABSAR AHMAD BANDAY — Embedded Systems, Robotics, IoT and Automation" />
 
 <br/>
 
