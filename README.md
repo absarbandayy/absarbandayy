@@ -1,250 +1,303 @@
 <div align="center">
 
-<img src="absar-header.svg" width="100%" alt="ABSAR BANDAY — Embedded Systems, Robotics, IoT and Automation" />
+<img src="assets/hero-control-room.svg" width="100%" alt="ABSAR BANDAY — Embedded Systems / Robotics / Intelligent Hardware" />
 
 <br/>
 
+[![Location](https://img.shields.io/badge/LOCATION-KARNATAKA%2C%20INDIA-101820?style=for-the-badge&labelColor=101820&color=00E5A8)](https://github.com/absarbandayy)
+[![Focus](https://img.shields.io/badge/FOCUS-EMBEDDED%20%2F%20ROBOTICS-101820?style=for-the-badge&labelColor=101820&color=00E5A8)](https://github.com/absarbandayy)
+[![Email](https://img.shields.io/badge/CONTACT-EMAIL-101820?style=for-the-badge&labelColor=101820&color=00E5A8)](mailto:absarbandayy@gmail.com)
 
+**I build systems that sense, compute, communicate and act.**
 
-**ELECTRICAL ENGINEER · EMBEDDED SYSTEMS · EV · IoT · AUTOMATION**
-
-*Building at the intersection of Electronics, Intelligence & Automation.*
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ABSAR%20BANDAY-B31224?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/absarbandayy/)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-B31224?style=flat-square&logo=gmail&logoColor=white)](mailto:absarbandayy@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-ABSARBANDAYY-B31224?style=flat-square&logo=github&logoColor=white)](https://github.com/absarbandayy)
+*Embedded Systems · Robotics · EV Engineering · IoT · Intelligent Hardware*
 
 </div>
 
 ---
 
-## `01 / PROFILE`
+## `// 00. SYSTEM BOOT`
 
-I'm an Electrical Engineering graduate from the **University of Kashmir (2026)**, focused on embedded systems, intelligent hardware, IoT and electric mobility.
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│  USER       : ABSAR BANDAY                                           │
+│  BASE       : KARNATAKA, INDIA                                       │
+│  DISCIPLINE : ELECTRICAL ENGINEERING                                 │
+│  DOMAIN     : EMBEDDED SYSTEMS / CONTROL / CONNECTED DEVICES         │
+│  MODE       : BUILD → INTEGRATE → INSTRUMENT → VALIDATE              │
+└──────────────────────────────────────────────────────────────────────┘
+```
 
-I enjoy building systems where firmware meets the physical world — from sensor interfaces and microcontroller-based control to motor-drive testbeds and connected devices. My experience includes hardware prototyping, firmware integration, communication protocols, bench debugging, and research into AI/ML applications for EV charging infrastructure.
+Electrical Engineering graduate from the **University of Kashmir** with an IoT-oriented engineering background and hands-on experience across embedded hardware, firmware integration, control systems, EV diagnostics and applied machine learning.
 
-- **Focus:** Embedded systems, robotics, automation, EV systems and connected hardware.
-- **Hardware:** ESP32, ESP8266, Arduino, Raspberry Pi and sensor-based systems.
-- **Research:** EV charging analytics and machine-learning approaches to infrastructure planning.
-- **Currently building:** A stronger foundation in embedded engineering, control and intelligent hardware.
+I am interested in the engineering layer where software meets the physical world: microcontrollers, sensors, actuators, motor-control interfaces, telemetry and intelligent automation. I enjoy taking a system from an initial block diagram to a prototype that can be tested, measured and improved.
+
+**Current technical direction:** embedded firmware, real-time control, robotics, industrial IoT and hardware-software integration.
 
 ---
 
-## `02 / git log --graph`
+## `// 01. ENGINEERING STACK`
 
-*A project and engineering-milestone timeline — not a representation of GitHub commits.*
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### EMBEDDED / EDGE
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" height="38" alt="Arduino and Raspberry Pi" />
+
+- ESP32 / ESP8266
+- Arduino platforms
+- Raspberry Pi
+- Sensors & actuators
+- UART · I²C · SPI
+- Hardware prototyping
+- Firmware / peripheral integration
+
+</td>
+<td width="50%" valign="top">
+
+### SOFTWARE / COMPUTE
+<img src="https://skillicons.dev/icons?i=c,python,matlab" height="38" alt="C, Python and MATLAB" />
+
+- C / Embedded C
+- Python
+- MATLAB / Simulink
+- MySQL
+- Data processing
+- Model development
+- System simulation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### INTELLIGENCE / ML
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="38" alt="TensorFlow, PyTorch and scikit-learn" />
+
+- KNN · K-Means
+- Linear Regression
+- Decision Trees · Random Forest
+- PCA
+- LSTM · GCN / TGCN
+- DQN concepts
+
+</td>
+<td width="50%" valign="top">
+
+### ENGINEERING TOOLCHAIN
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" height="38" alt="Git, GitHub, VS Code and Linux" />
+
+- Git / GitHub
+- VS Code
+- MATLAB / Simulink
+- AutoCAD
+- 3D printing
+- Laser cutting / CNC
+- TCP/IP · LAN / WAN · routing & switching
+
+</td>
+</tr>
+</table>
+
+<sub>Icons are visual references to tools and technologies listed in my CV; they do not imply equal depth of expertise in every framework.</sub>
+
+---
+
+## `// 02. SELECTED ENGINEERING WORK`
+
+<div align="center">
+<img src="assets/ev-control-architecture.svg" width="100%" alt="EV diagnostic and tuning platform system architecture" />
+</div>
+
+### `01` — CLOSED-LOOP EV DIAGNOSTIC & TUNING PLATFORM
+
+**EV systems · Embedded control · MATLAB/Simulink · Telemetry**
+
+A testing and validation platform integrating simulation, embedded control, motor-control interfaces, telemetry and real-time monitoring. Designed an Arduino-based communication interface to interact with an onboard FOC motor controller, enabling MATLAB/Simulink-based command generation and real-time control.
+
+**Engineering focus**
+- MATLAB/Simulink command generation and system-level simulation.
+- Arduino-based interface to the onboard FOC motor controller.
+- Motor-control integration, telemetry and performance monitoring.
+- Condition emulation and hardware-in-the-loop testing concepts.
+
+`MATLAB/Simulink` `Arduino` `FOC interface` `EV diagnostics` `HIL`
+
+**Code:** Repository not published yet.
+
+---
+
+### `02` — EV CHARGING STATION PREDICTION & ROUTE OPTIMISATION
+
+**Applied ML · Mobility data · Charging infrastructure**
+
+Research work exploring EV charging-station availability prediction and route optimisation using charging-station, charging-session and traffic information.
+
+| Model / method | Role in the work |
+|---|---|
+| KNN, K-Means | Baseline prediction and clustering approaches |
+| Decision Trees, Linear Regression | Supervised modelling |
+| LSTM, GCN / TGCN | Explored for temporal / graph-based demand patterns |
+| DQN | Exposure to reinforcement-learning approaches |
+| Traffic + station data | Inputs considered for route and availability planning |
+
+Research internship: **IIT Delhi · December 2024 – March 2025**
+
+`Python` `Machine Learning` `EV charging` `Traffic data` `Forecasting`
+
+**Code:** Repository not published yet.
+
+---
+
+### `03` — PAPER MÂCHÉ DRYER
+
+**Embedded sensing · Thermal control · Product prototyping**
+
+A compact sensor-driven dryer / dehumidifier prototype designed around controlled heating, optimised airflow and active dehumidification. The system used closed-loop temperature and humidity feedback to maintain stable setpoints and support more uniform drying.
+
+- Closed-loop temperature and humidity feedback.
+- Controlled heating and airflow.
+- Modular blower / heater / desiccant concept.
+- Insulated enclosure panels and drying-profile trials.
+- Designed to reduce warping and improve consistency across material thicknesses.
+
+`ESP32 / embedded control` `Sensors` `Thermal systems` `Prototyping`
+
+**Code:** Repository not published yet.
+
+---
+
+### `04` — HOME AUTOMATION SYSTEMS
+
+**IoT · Connected devices · Automation**
+
+A smart-home system enabling control of lighting, appliances and security through voice commands and a mobile application, with an emphasis on convenience and energy efficiency.
+
+- IoT-based device control.
+- Mobile-app interaction.
+- Voice-command interface.
+- Appliance and lighting automation.
+
+`ESP32 / ESP8266` `IoT` `Home automation`
+
+**Code:** Repository not published yet.
+
+---
+
+### `05` — SMART WEARABLE VISION SYSTEM
+
+**Confidential R&D · Embedded interfacing · Prototype validation**
+
+Contributed to early-stage development of a smart-goggle prototype, focusing on extracting and interfacing device data through hardware communication interfaces. Supported hardware integration, prototype testing and exploration of the proposed system architecture.
+
+`Embedded interfaces` `Device data` `Hardware integration`
+
+<sub>Further technical details are withheld because the work was confidential.</sub>
+
+---
+
+### `06` — CONSTRUCTION SITE INTELLIGENCE PLATFORM
+
+**Confidential R&D · Hardware development · Monitoring**
+
+Contributed to a hardware-driven construction-management and operational-monitoring concept, supporting system design, hardware development, prototyping and technical validation.
+
+<sub>Further technical details are withheld because the work was confidential.</sub>
+
+---
+
+## `// 03. EXPERIENCE TRACE`
 
 ```text
-●───[2026]  CLOSED-LOOP EV DRIVETRAIN TESTBED
-│            Arduino speed-reference firmware, FOC motor interface,
-│            RPM feedback, MATLAB supervisory PI control and Modbus metering.
-│
-●───[2025]  EV CHARGING ANALYTICS | IIT DELHI
-│            Explored charging-session patterns and station utilisation;
-│            developed Python workflows using KNN, K-Means, PCA,
-│            regression and tree-based models.
-│
-●───[PROJECT] PAPER MÂCHÉ DRYING SYSTEM
-│            ESP32-based closed-loop temperature control with DS18B20,
-│            SSR-switched heating/airflow, TFT touch display and buzzer.
-│            Reported drying cycle reduced to 4–7 hours; used at a
-│            cooperative workshop in Srinagar.
-│
-●───[PROJECT] IoT HOME AUTOMATION
-│            ESP8266/ESP32, relay control, custom mobile app and Alexa
-│            voice control via Espalexa; deployed in five homes.
-│
-└───[R&D]     SMART WEARABLE + CONSTRUCTION-SITE INTELLIGENCE
-             Early-stage confidential prototype work involving device
-             data extraction, sensor integration and hardware validation.
+2025.12 ── 2026.06   QUANTAFONS PRIVATE LIMITED
+                     Embedded Systems Intern
+                     ESP32 / ESP8266 · Sensors · Control modules
+                     Firmware integration · Prototyping · Debugging
+
+2024.12 ── 2025.03   INDIAN INSTITUTE OF TECHNOLOGY DELHI
+                     Research Intern
+                     AI/ML for EV charging infrastructure
+                     Charging sessions · Station utilisation · Traffic patterns
+
+2024.01 ── 2024.02   J&K POWER DEVELOPMENT CORPORATION LTD.
+                     Electrical Engineering Intern
+                     105 MW Kangan · 15 MW Ganderbal
+                     Generation · Transformers · Switchgear · Protection
+
+2023.04 ── 2026.07   STUDIO KILAB PRIVATE LIMITED
+                     Freelance Technical Associate
+                     Hardware support · IT systems · Automation
+                     Prototyping · Troubleshooting · Technical delivery
 ```
 
 ---
 
-## `03 / SELECTED BUILDS`
+## `// 04. HARDWARE & SYSTEMS MINDSET`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+<img src="assets/signal-lab.svg" width="100%" alt="Signal traces and engineering instrumentation graphic" />
+</div>
 
-### `01` — EV DRIVETRAIN TESTBED
+I approach engineering problems through a practical systems workflow:
 
-**Closed-Loop EV Drivetrain Testbed**
-
-A laboratory-scale EV test platform integrating an IPM/PMSM motor with an onboard FOC controller, Arduino-generated speed reference, load motor and switched resistive load bank.
-
-- Arduino Uno PWM-to-0–5 V speed reference
-- RPM feedback and MATLAB PI speed control
-- STOP command and communication watchdog
-- DC energy metering through Modbus RTU
-
-`Arduino` `Embedded C` `MATLAB` `Modbus`
-
-**Repository:** Not published yet.
-
-</td>
-<td width="50%" valign="top">
-
-### `02` — PAPER MÂCHÉ DRYER
-
-**ESP32 Closed-Loop Drying System**
-
-A sensor-driven dryer built to improve the drying process for paper mâché products, using controlled heating and airflow.
-
-- DS18B20 temperature sensing
-- SSR-based heater and airflow switching
-- 2.8-inch SPI TFT touch interface
-- Reported cycle time: 4–7 hours
-
-`ESP32` `Sensors` `Control Systems` `SPI`
-
-**Repository:** Not published yet.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### `03` — IoT HOME AUTOMATION
-
-**Connected Home Control System**
-
-A DIY ESP8266/ESP32-based system for controlling lighting and appliances through a custom mobile app and Alexa voice commands.
-
-- Relay-based appliance control
-- Alexa integration using Espalexa
-- Deployed in five homes and reported operational
-
-`ESP8266` `ESP32` `IoT` `Alexa`
-
-**Repository:** Not published yet.
-
-</td>
-<td width="50%" valign="top">
-
-### `04` — EV CHARGING ANALYTICS
-
-**EV Charging Station Prediction & Optimisation**
-
-Research work analysing EV charging sessions, station utilisation and charging demand, with ML approaches for infrastructure planning.
-
-- Caltech EV charging dataset analysis
-- KNN, K-Means, PCA and regression
-- Decision Trees and Random Forest
-- Exposure to LSTM, TGCN and DQN approaches
-
-`Python` `Scikit-learn` `TensorFlow` `PyTorch`
-
-**Research experience:** IIT Delhi, Dec 2024 – Mar 2025.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### `05` — SMART WEARABLE VISION
-
-**Smart-Goggle Prototype | Confidential R&D**
-
-Early-stage R&D contribution focused on extracting and interfacing device data from a commercial smart-goggle prototype.
-
-- UART RX/TX data extraction
-- ESP-IDF / Arduino-based interfacing
-- Serial-stream characterisation and prototype testing
-
-`ESP32` `ESP-IDF` `UART`
-
-**Details:** Limited due to confidentiality.
-
-</td>
-<td width="50%" valign="top">
-
-### `06` — CONSTRUCTION SITE INTELLIGENCE
-
-**Sensor-Based Site Monitoring | Confidential R&D**
-
-Hardware prototyping for a construction-site monitoring concept using a distributed sensor-data pipeline.
-
-- Hall-effect and ultrasonic sensors
-- Temperature/humidity and reed sensors
-- ESP32/ESP8266 integration
-- UART data transmission and prototype validation
-
-`ESP32` `ESP8266` `Sensors` `UART`
-
-**Details:** Limited due to confidentiality.
-
-</td>
-</tr>
-</table>
+```text
+REQUIREMENTS
+    │
+    ▼
+SYSTEM ARCHITECTURE ──── Interfaces / Power / Data flow
+    │
+    ▼
+HARDWARE + FIRMWARE ──── MCU / Sensors / Actuators
+    │
+    ▼
+INTEGRATION ──────────── Protocols / Control / Telemetry
+    │
+    ▼
+INSTRUMENTATION ──────── Logs / Measurements / Diagnostics
+    │
+    ▼
+VALIDATION ───────────── Test / Debug / Iterate
+```
 
 ---
 
-## `04 / TECHNOLOGY MATRIX`
+## `// 05. RECOGNITION`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**EMBEDDED & HARDWARE**
-
-`Arduino` · `ESP32` · `ESP8266` · `Raspberry Pi` · `Sensors & Actuators` · `UART` · `I²C` · `SPI` · `CAN` · `Modbus RTU` · `MQTT` · `BLE` · `Wi-Fi`
-
-</td>
-<td width="50%" valign="top">
-
-**PROGRAMMING & ENGINEERING**
-
-`C / Embedded C` · `Python` · `MATLAB` · `MATLAB/Simulink` · `Linux` · `MySQL` · `PlatformIO` · `ESP-IDF`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**AI & MACHINE LEARNING**
-
-`TensorFlow` · `PyTorch` · `Pandas` · `Matplotlib` · `KNN` · `K-Means` · `PCA` · `Regression` · `Decision Trees` · `Random Forest` · `LSTM` · `TGCN` · `DQN`
-
-</td>
-<td width="50%" valign="top">
-
-**TOOLS & FABRICATION**
-
-`Git` · `GitHub` · `VS Code` · `Arduino IDE` · `KiCad` · `AutoCAD` · `3D Printing` · `Laser Cutting` · `CNC`
-
-</td>
-</tr>
-</table>
+- **Winner — National Robotics Championship**, Delhi Public School R.K. Puram, New Delhi (2018).
+- **Robotics Workshop Facilitator** — TechKnow Workshop, Delhi Public School Srinagar.
+- **Student Innovator** — Atal Tinkering Lab, Innovation Mission, Delhi Public School Srinagar.
 
 ---
 
-## `05 / GITHUB TELEMETRY`
+## `// 06. GITHUB TELEMETRY`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=absarbandayy&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=E34B58&icon_color=E34B58&text_color=E6E6E6&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-streak-stats.demolab.com?user=absarbandayy&hide_border=true&background=0D0D0F&ring=E34B58&fire=E34B58&currStreakLabel=E34B58&sideLabels=E6E6E6&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=absarbandayy&show_icons=true&hide_border=true&bg_color=0B1114&title_color=00E5A8&icon_color=00E5A8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=absarbandayy&layout=compact&hide_border=true&bg_color=0B1114&title_color=00E5A8&text_color=C9D1D9" alt="Most used languages" />
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=absarbandayy&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=E34B58&text_color=E6E6E6" alt="Most-used languages from public repositories" />
+<img width="80%" src="https://streak-stats.demolab.com?user=absarbandayy&hide_border=true&background=0B1114&ring=00E5A8&fire=00E5A8&currStreakLabel=00E5A8&sideLabels=C9D1D9&dates=77838B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak statistics" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=absarbandayy&bg_color=0D0D0F&color=E6E6E6&line=E34B58&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=absarbandayy&bg_color=0B1114&color=C9D1D9&line=00E5A8&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
-<sub>These cards query GitHub activity dynamically. Since this account is being set up, statistics, streaks, language breakdowns and the activity graph may initially be empty. They will populate as public repositories and contributions appear. Third-party card availability is not guaranteed.</sub>
+<sub>Live third-party widgets. With no public repositories or contribution history yet, these panels may show empty or minimal data. They display GitHub data when available; no statistics are hard-coded.</sub>
 
 ---
 
-## `06 / CONNECT`
+## `// 07. CONNECT`
 
 <div align="center">
 
-**Have a hardware problem worth solving? Let's build something.**
+**Have a system to prototype, debug or bring to life?**
 
-[LinkedIn](https://www.linkedin.com/in/absarbandayy/) &nbsp; / &nbsp; [Email](mailto:absarbandayy@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/absarbandayy)
+<a href="mailto:absarbandayy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00E5A8?style=for-the-badge&logo=gmail&logoColor=071014&labelColor=00E5A8" alt="Email Absar" /></a>
+<a href="https://github.com/absarbandayy"><img src="https://img.shields.io/badge/GITHUB-00E5A8?style=for-the-badge&logo=github&logoColor=071014&labelColor=00E5A8" alt="GitHub profile" /></a>
 
-<sub>ABSAR AHMAD BANDAY · EMBEDDED SYSTEMS / ROBOTICS / IoT</sub>
+**ABSAR BANDAY** · Karnataka, India
+
+<sub>ENGINEER THE INTERFACE BETWEEN THE DIGITAL AND PHYSICAL WORLDS.</sub>
 
 </div>
