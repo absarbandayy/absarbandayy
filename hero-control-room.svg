@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070B0D"/><stop offset=".55" stop-color="#0B1517"/><stop offset="1" stop-color="#07100F"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#00E5A8" stop-opacity="0"/><stop offset=".5" stop-color="#00E5A8"/><stop offset="1" stop-color="#00E5A8" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#21443D" stroke-width="1" opacity=".32"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1400" height="520" fill="url(#bg)"/><rect width="1400" height="520" fill="url(#grid)"/>
+<path d="M0 410H1400" stroke="#00E5A8" opacity=".35"/>
+<g stroke="#00E5A8" fill="none" opacity=".68">
+ <path d="M820 0V75H900V130H1010V180H1090V250H1400" stroke-width="2"/>
+ <path d="M950 0V45H1040V90H1150V140H1250V195H1400" stroke-width="1"/>
+ <path d="M780 520V440H870V390H960V340H1080V290H1400" stroke-width="2"/>
+ <path d="M1030 520V470H1110V420H1200V370H1310V320H1400" stroke-width="1"/>
+</g>
+<g fill="#00E5A8" filter="url(#glow)">
+ <circle cx="820" cy="75" r="4"/><circle cx="1010" cy="180" r="4"/><circle cx="1090" cy="250" r="4"/>
+ <circle cx="960" cy="340" r="4"/><circle cx="1200" cy="370" r="4"/>
+</g>
+<!-- right-side technical HUD -->
+<g transform="translate(1040 120)" font-family="monospace">
+ <rect x="0" y="0" width="285" height="245" rx="8" fill="#0A1715" stroke="#1B6856"/>
+ <text x="20" y="30" fill="#00E5A8" font-size="13" letter-spacing="2">SYSTEM / PROFILE</text>
+ <path d="M20 45H265" stroke="#1B6856"/>
+ <text x="20" y="78" fill="#7B9991" font-size="12">DOMAIN</text><text x="140" y="78" fill="#E4F5EF" font-size="12">EMBEDDED</text>
+ <text x="20" y="111" fill="#7B9991" font-size="12">STACK</text><text x="140" y="111" fill="#E4F5EF" font-size="12">MCU / IoT / EV</text>
+ <text x="20" y="144" fill="#7B9991" font-size="12">MODE</text><text x="140" y="144" fill="#00E5A8" font-size="12">BUILD + TEST</text>
+ <text x="20" y="177" fill="#7B9991" font-size="12">LOCATION</text><text x="140" y="177" fill="#E4F5EF" font-size="12">KARNATAKA, IN</text>
+ <path d="M20 195H265" stroke="#1B6856"/>
+ <text x="20" y="222" fill="#00E5A8" font-size="11">● READY TO ENGINEER</text>
+</g>
+<g font-family="monospace">
+ <text x="76" y="75" fill="#00E5A8" font-size="15" letter-spacing="5">ENGINEERING / EMBEDDED / INTELLIGENCE</text>
+ <text x="70" y="205" fill="#EAF5F1" font-size="94" font-weight="800" letter-spacing="-3">ABSAR</text>
+ <text x="70" y="300" fill="#00E5A8" font-size="94" font-weight="800" letter-spacing="-3" filter="url(#glow)">BANDAY</text>
+ <text x="78" y="355" fill="#B4C8C1" font-size="20" letter-spacing="2">BUILDING SYSTEMS THAT SENSE, COMPUTE,</text>
+ <text x="78" y="386" fill="#B4C8C1" font-size="20" letter-spacing="2">COMMUNICATE &amp; ACT.</text>
+ <text x="78" y="465" fill="#638078" font-size="14" letter-spacing="3">EMBEDDED SYSTEMS  //  ROBOTICS  //  EV  //  IoT  //  CONTROL</text>
+ <text x="1320" y="485" text-anchor="end" fill="#42685D" font-size="12">AB / 0x01</text>
+</g>
+<rect x="0" y="0" width="1400" height="5" fill="url(#beam)"/>
+</svg>
